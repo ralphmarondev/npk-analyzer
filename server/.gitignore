@@ -1,0 +1,8 @@
+.venv
+.idea
+*.sqlite3
+*.env
+
+**/**/**0**.py
+**/__pycache__
+**/**/__pycache__
